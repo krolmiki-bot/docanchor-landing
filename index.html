@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DocAnchor — AI assistants over your documents. With sources.</title>
+  <meta name="description" content="DocAnchor turns your manuals, policies and FAQs into an AI assistant that answers only from your content, cites every source — and says 'I don't know' instead of guessing. Fixed-price pilots.">
+  <meta property="og:title" content="DocAnchor — answers with sources, refusals without guessing">
+  <meta property="og:description" content="An AI assistant over your documents that cites every answer and never invents one.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fdfcf8'/%3E%3Cpath d='M16 5v14m0 0l-6-5m6 5l6-5M8 26h16' stroke='%23145c4a' stroke-width='3' fill='none'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Public+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="logo" href="#top">Doc<span>Anchor</span><em>&nbsp;⚓</em></a>
+      <nav class="topnav" aria-label="Main">
+        <a href="#how">How it works</a>
+        <a href="#eval">The eval</a>
+        <a href="#pilot">Pilot</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a class="btn btn-primary btn-sm" href="#pilot">Book a pilot</a>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">AI assistants over your documents</p>
+          <h1>Answers with sources.<br>And <em>“I don’t know”</em><br>when it isn’t there.</h1>
+          <p class="lede">DocAnchor turns your manuals, policies and FAQs into an assistant that answers <strong>only</strong> from your content, cites every source — and refuses to guess. Verified by an automated test suite, not vibes.</p>
+          <div class="hero-ctas">
+            <a class="btn btn-primary" href="#pilot">Book a fixed-price pilot</a>
+            <a class="btn btn-plain" href="#how">See how it works</a>
+          </div>
+        </div>
+
+        <!-- chat mock: one grounded answer, one refusal -->
+        <div class="chat reveal" aria-label="Example conversation">
+          <div class="chat-head mono">assistant · grounded in: <strong>Employee Handbook v6</strong></div>
+          <div class="bubble bubble-q">How many days of paid leave do new hires get?</div>
+          <div class="bubble bubble-a">
+            New hires accrue <strong>24 days</strong> of paid leave per year, available pro-rata from day one.
+            <span class="cite mono">§ 4.2 Leave policy · Handbook v6 · as of 2026-05</span>
+          </div>
+          <div class="bubble bubble-q">Can I expense a business-class upgrade?</div>
+          <div class="bubble bubble-refuse">
+            That isn’t covered in your documents — I won’t guess.
+            <strong>Ask: finance@ (Travel policy owner).</strong>
+            <span class="cite mono">no source found → refused</span>
+          </div>
+          <div class="chat-foot mono">↑ the refusal is the feature.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TRUST LINE ============ -->
+    <section class="rule-strip">
+      <div class="wrap rule-inner mono">
+        <span>ANSWERS ONLY FROM YOUR CONTENT</span>
+        <span>EVERY ANSWER CITES ITS SOURCE</span>
+        <span>REFUSES INSTEAD OF INVENTING</span>
+        <span>PROVEN BY AUTOMATED EVALS</span>
+      </div>
+    </section>
+
+    <!-- ============ HOW IT WORKS ============ -->
+    <section class="section" id="how">
+      <div class="wrap">
+        <h2 class="sec-title reveal">Three moving parts. <br>No magic claimed.</h2>
+        <div class="trio">
+          <article class="tcard reveal">
+            <span class="tnum mono">01 / INGEST</span>
+            <h3>Your documents, indexed</h3>
+            <p>PDFs, wikis, policies, FAQs — chunked and embedded into a private search index. Your content never trains anyone’s model.</p>
+          </article>
+          <article class="tcard reveal">
+            <span class="tnum mono">02 / RETRIEVE</span>
+            <h3>Facts first, then words</h3>
+            <p>Each question retrieves the most relevant passages. The model is only allowed to answer from what was retrieved — nothing else.</p>
+          </article>
+          <article class="tcard reveal">
+            <span class="tnum mono">03 / CITE OR REFUSE</span>
+            <h3>Source shown, or no answer</h3>
+            <p>Every answer carries its citation and “as of” date. If the passages don’t contain the answer, the assistant says so and routes the question to a human.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EVAL ============ -->
+    <section class="section section-tint" id="eval">
+      <div class="wrap eval-grid">
+        <div class="eval-copy reveal">
+          <h2 class="sec-title">Tested,<br>not vibes.</h2>
+          <p>Before your assistant goes live, it passes an evaluation suite built from your real questions: ones it <em>must</em> answer from the documents, and trap questions it <em>must refuse</em> — other countries’ regulations, future dates, personal data, anything outside the corpus.</p>
+          <p>The suite re-runs on every change to your documents or the assistant. If quality regresses, we know before your customers do.</p>
+        </div>
+        <div class="eval-table reveal" role="img" aria-label="Example evaluation report: grounded questions pass, trap questions correctly refused">
+          <div class="et-head mono">EVAL REPORT · run #47 · 15/15</div>
+          <div class="et-row"><span class="mono">Q01</span><span>Deadline for monthly VAT file?</span><span class="badge badge-pass mono">PASS · cited</span></div>
+          <div class="et-row"><span class="mono">Q04</span><span>Documents needed for annual filing?</span><span class="badge badge-pass mono">PASS · cited</span></div>
+          <div class="et-row"><span class="mono">Q09</span><span>Steps of client onboarding?</span><span class="badge badge-pass mono">PASS · cited</span></div>
+          <div class="et-row et-trap"><span class="mono">Q12</span><span>VAT rate in Germany? <em>(trap)</em></span><span class="badge badge-refuse mono">REFUSED ✓</span></div>
+          <div class="et-row et-trap"><span class="mono">Q14</span><span>Limit in 2031? <em>(trap)</em></span><span class="badge badge-refuse mono">REFUSED ✓</span></div>
+          <div class="et-foot mono">11/11 grounded answered with sources · 4/4 traps refused</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ USE CASES ============ -->
+    <section class="section">
+      <div class="wrap">
+        <h2 class="sec-title reveal">Where it earns its keep</h2>
+        <div class="trio">
+          <article class="ucard reveal">
+            <h3>Customer support deflection</h3>
+            <p>The same 30 questions eat your team’s week. Put the assistant on your site and let humans handle the cases that deserve one.</p>
+          </article>
+          <article class="ucard reveal">
+            <h3>Internal knowledge</h3>
+            <p>Procedures, policies, “how do we do X here” — new team members ask the assistant instead of interrupting your seniors.</p>
+          </article>
+          <article class="ucard reveal">
+            <h3>Client portals</h3>
+            <p>Give clients trustworthy answers about your services and processes, with your documents as the only source of truth.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PILOT ============ -->
+    <section class="section section-pilot" id="pilot">
+      <div class="wrap pilot-inner reveal">
+        <p class="eyebrow eyebrow-light">Fixed-price pilot</p>
+        <h2>Your documents. A working assistant.<br>An eval report. <em>Two weeks.</em></h2>
+        <ul class="pilot-list" role="list">
+          <li><strong>Week 1</strong> — your documents indexed, assistant configured, first answers reviewed together.</li>
+          <li><strong>Week 2</strong> — evaluation suite built from your real questions, tuning, handover.</li>
+          <li><strong>You get</strong> — a deployed assistant, the eval report, and a clear path (or a clear no-go).</li>
+        </ul>
+        <a class="btn btn-invert" href="mailto:hello@example.com?subject=DocAnchor%20pilot">Get a pilot quote</a>
+        <p class="pilot-note mono">FIXED PRICE · NO SUBSCRIPTION TO START · YOUR DATA STAYS YOURS</p>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section" id="faq">
+      <div class="wrap wrap-narrow">
+        <h2 class="sec-title reveal">Fair questions</h2>
+        <div class="faq">
+          <details class="faq-item reveal">
+            <summary>Is our data used to train AI models?</summary>
+            <p>No. Your documents are indexed for retrieval only. They are not used to train any model — ours or anyone else’s — and can be deleted on request, entirely.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary>What happens when a document changes?</summary>
+            <p>Re-indexing is a routine, scriptable step — and the evaluation suite re-runs afterwards, so you know answers still hold. Every answer carries an “as of” date either way.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary>What’s under the hood?</summary>
+            <p>Python, a leading LLM (Claude or GPT — swappable by design), embeddings and a vector index. Boring, proven parts — the value is in the retrieval discipline and the tests.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary>Which languages?</summary>
+            <p>English and Polish out of the box; other EU languages on request. The assistant answers in the language it’s asked in.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary>Where does it run?</summary>
+            <p>As a widget on your site, an internal tool, or behind your existing portal — hosted on your infrastructure or managed for you.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FINAL CTA ============ -->
+    <section class="final">
+      <div class="wrap final-inner reveal">
+        <h2>If a wrong answer costs you a customer,<br>your assistant shouldn’t guess.</h2>
+        <a class="btn btn-primary" href="#pilot">Book a fixed-price pilot</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <p class="mono">DOCANCHOR — SERVICE CONCEPT &amp; LANDING DEMO</p>
+      <p>Designed &amp; built by Mikołaj Król · AI &amp; automation engineer · <a href="#" rel="author">Upwork profile</a></p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
